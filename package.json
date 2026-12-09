@@ -21,5 +21,27 @@
     "body-parser": "^2.4.0",
     "express": "^5.3.0",
     "hbs": "^4.4.0"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "supertest": "^7.3.2"
+  }
+
+  {
+  "name": "student-feedback-server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "engines": {
+    "node": "^26.0.0",
+    "npm": ">=11.0.0"
+  },
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "author": "Marie",
+  "license": "ISC",
+  "dependencies": {
+  }
   }
 }
